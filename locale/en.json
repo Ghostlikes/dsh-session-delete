@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds Delete session to the bottom of a session's right-click or ellipsis menu. It asks for confirmation, then permanently removes the session log, its derived caches, and attachment objects used only by that session. Subagent logs owned by the session are removed with it. Active or open sessions are refused; switch to another session, or restart DSH first if the session is still open. Turn the plugin off to remove the menu action."
+  }
+}

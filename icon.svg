@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsdIconInk" x1="10" y1="8" x2="27" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F08D7B"/>
+      <stop offset="1" stop-color="#BD4F60"/>
+    </linearGradient>
+  </defs>
+  <path d="M14.2 10.3V8.7C14.2 7.76 14.96 7 15.9 7H20.1C21.04 7 21.8 7.76 21.8 8.7V10.3" stroke="url(#dsdIconInk)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8.6" y="10.3" width="18.8" height="2.9" rx="1.45" fill="url(#dsdIconInk)"/>
+  <path d="M11.4 15.3H24.6L23.57 27.86C23.49 28.84 22.67 29.6 21.69 29.6H14.31C13.33 29.6 12.51 28.84 12.43 27.86L11.4 15.3Z" stroke="url(#dsdIconInk)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M15.5 18.8V25.6M20.5 18.8V25.6" stroke="url(#dsdIconInk)" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
